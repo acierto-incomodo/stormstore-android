@@ -257,8 +257,8 @@ class MainActivity : ComponentActivity() {
 fun MainBottomBar(selectedItem: Int, onItemSelected: (Int) -> Unit) {
     NavigationBar {
         NavigationBarItem(
-            icon = { Icon(Icons.Default.ShoppingCart, contentDescription = "Tienda") },
-            label = { Text("Tienda") },
+            icon = { Icon(Icons.Default.ShoppingCart, contentDescription = "Aplicaciones") },
+            label = { Text("Aplicaciones") },
             selected = selectedItem == 0,
             onClick = { onItemSelected(0) }
         )
@@ -332,7 +332,7 @@ fun StoreListScreen(context: Context) {
         ScreenState.Content -> {
             Column(modifier = Modifier.fillMaxSize().padding(16.dp)) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    Text(text = "Tienda", style = MaterialTheme.typography.headlineMedium, fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
+                    Text(text = "Aplicaciones", style = MaterialTheme.typography.headlineMedium, fontWeight = FontWeight.Bold, modifier = Modifier.weight(1f))
                     IconButton(onClick = { refreshTrigger++ }) {
                         Icon(Icons.Default.Refresh, contentDescription = "Recargar")
                     }
@@ -593,7 +593,7 @@ fun AboutScreen() {
             Image(painter = painterResource(id = R.mipmap.ic_launcher_foreground), contentDescription = null, modifier = Modifier.size(120.dp))
             Spacer(modifier = Modifier.height(24.dp))
             Text(text = "StormStore", style = MaterialTheme.typography.headlineLarge, fontWeight = FontWeight.ExtraBold, color = MaterialTheme.colorScheme.primary)
-            Text(text = "Tu tienda de juegos favorita", style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            Text(text = "Tu tienda de aplicaciones favorita", style = MaterialTheme.typography.bodyLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
             Spacer(modifier = Modifier.height(48.dp))
             Text(text = "Desarrollado por:", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.secondary)
             Text(text = "StormGamesStudios", style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
