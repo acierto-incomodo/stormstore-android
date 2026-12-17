@@ -30,5 +30,13 @@
     "imageUrl": "https://raw.githubusercontent.com/acierto-incomodo/android-apps/main/Clase-WEB.png",
     "downloadUrl": "https://raw.githubusercontent.com/acierto-incomodo/android-apps/main/Clase-WEB.apk",
     "version": "1.0.1"
+  },
+  {
+    "name": "MultiAI",
+    "packageName": "com.stormgamesstudios.multiai",
+    "description": "App para acceder a varias IAs.",
+    "imageUrl": "https://raw.githubusercontent.com/acierto-incomodo/android-apps/main/MultiAI.png",
+    "downloadUrl": "https://raw.githubusercontent.com/acierto-incomodo/android-apps/main/MultiAI.apk",
+    "version": "1.0.0"
   }
 ]
